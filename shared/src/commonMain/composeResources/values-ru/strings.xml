@@ -28,4 +28,12 @@
     <string name="circuit_not_found">Трасса не найдена</string>
     <string name="error_loading">Ошибка загрузки данных</string>
     <string name="retry">Повторить</string>
+    <string name="refresh">Обновить</string>
+    <string name="all_races">Все</string>
+    <string name="favorites">Избранное</string>
+    <string name="add_to_favorites">В избранное</string>
+    <string name="remove_from_favorites">Убрать из избранного</string>
+    <string name="no_favorites">Избранных гонок пока нет</string>
+    <string name="offline_mode_banner">Офлайн-режим: данные из кэша</string>
+    <string name="select_race_placeholder">Выберите гонку для просмотра деталей</string>
 </resources>
